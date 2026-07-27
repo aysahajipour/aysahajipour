@@ -50,5 +50,4 @@ AI chatbot backend platform with:
 
 ## Contact
 
-LinkedIn:
-GitHub:
+Whatsapp: +98-9352505353
