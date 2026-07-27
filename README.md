@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Aysa Hajipour 👋
 
-<!--
-**aysahajipour/aysahajipour** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer | AI Infrastructure Engineer
 
-Here are some ideas to get you started:
+I build scalable backend systems and AI-powered applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+- C#
+- ASP.NET Core
+- Python
+- FastAPI
+- PostgreSQL
+- SQL Server
+- Docker
+- Redis
+- REST APIs
+- LLM Infrastructure
+- vLLM
+- OpenAI Compatible APIs
+
+
+## Featured Projects
+
+### DataPdAI Gateway
+Production-grade AI inference gateway built with ASP.NET Core 8.
+
+Features:
+- OpenAI compatible API
+- vLLM integration
+- Rate limiting
+- Circuit breaker
+- Prometheus metrics
+
+
+### AI Model Benchmark
+LLM evaluation framework for measuring:
+- latency
+- performance
+- inference behavior
+
+
+### AI Chatbot Platform
+AI chatbot backend platform with:
+- Authentication
+- Conversation management
+- Database persistence
+- LLM integration
+
+
+## Contact
+
+LinkedIn:
+GitHub:
