@@ -1,53 +1,40 @@
-# Hi, I'm Aysa Hajipour 👋
+## Hi, I'm Aisa 👋
 
-Backend Developer | AI Infrastructure Engineer
+**Backend & AI Infrastructure Engineer · Full-Stack Developer**
 
-I build scalable backend systems and AI-powered applications.
+I build and run production software end to end, and I specialize in the infrastructure that makes AI products reliable: LLM gateways, self-hosted inference, RAG and the backends around them.
 
-## Tech Stack
+📫 aisahajipour2002@gmail.com · 🌍 Remote (UTC+3:30) · 🗣️ English · Français · فارسی
+💼 **Open to remote full-time, contract and freelance work.**
 
-- C#
-- ASP.NET Core
-- Python
-- FastAPI
-- PostgreSQL
-- SQL Server
-- Docker
-- Redis
-- REST APIs
-- LLM Infrastructure
-- vLLM
-- OpenAI Compatible APIs
+---
 
+### 🔧 What I work on
 
-## Featured Projects
+- **LLM infrastructure:** OpenAI-compatible gateways, vLLM serving, model routing, rate limiting, cost and latency
+- **AI features in production:** RAG, embeddings, LLM pipelines with validation, retries and failure tracking
+- **Backend & APIs:** ASP.NET Core, Go, FastAPI, Node.js · auth, payments, admin and monitoring panels
+- **Ops:** Docker, Linux/VPS, Prometheus, releases and incident handling
 
-### DataPdAI Gateway
-Production-grade AI inference gateway built with ASP.NET Core 8.
+### ⭐ Featured project
 
-Features:
-- OpenAI compatible API
-- vLLM integration
-- Rate limiting
-- Circuit breaker
-- Prometheus metrics
+**[datapd-gateway](https://github.com/aysahajipour/datapd-gateway)**: an OpenAI-compatible AI gateway (ASP.NET Core 8) in front of a cluster of vLLM GPU nodes.
 
+- Model-aware routing to the least-busy healthy node (active requests ÷ weight + queue depth)
+- Per-node circuit breakers, retries and a bounded admission queue
+- API-key auth, Redis-backed per-key rate limiting, streaming usage capture
+- Prometheus metrics for latency, throughput and cost per request
 
-### AI Model Benchmark
-LLM evaluation framework for measuring:
-- latency
-- performance
-- inference behavior
+### 🏗️ In production
 
+- **VitMeet**: built end to end, including the application, a full admin panel and a monitoring panel
+- **AsllMarket**: a B2B export marketplace with payments, AI translation and search, on servers I run
 
-### AI Chatbot Platform
-AI chatbot backend platform with:
-- Authentication
-- Conversation management
-- Database persistence
-- LLM integration
+### 🧰 Stack
 
+`C#` `ASP.NET Core` `Go` `Python` `FastAPI` `TypeScript` `React` `Node.js`
+`PostgreSQL` `SQL Server` `Redis` `Docker` `Linux` `vLLM` `Prometheus`
 
-## Contact
+### 🤖 How I work
 
-Whatsapp: +98-9352505353
+I use AI coding agents (Claude Code) every day and treat their output as a first draft: read the diff, write the test, check the live service, *then* call it done.
