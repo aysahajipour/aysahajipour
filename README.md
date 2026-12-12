@@ -5,7 +5,7 @@
 I build and run production software end to end, and I specialize in the infrastructure that makes AI products reliable: LLM gateways, self-hosted inference, RAG and the backends around them.
 
 📫 aisahajipour2002@gmail.com · 🌍 Remote (UTC+3:30) · 🗣️ English · Français · فارسی
-💼 **Open to remote full-time, contract and freelance work.**
+💼 **Open to remote full-time, contract and freelance work.** → [Services & prices](https://aysahajipour.github.io/services/)
 
 ---
 
